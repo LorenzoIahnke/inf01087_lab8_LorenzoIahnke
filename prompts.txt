@@ -1,0 +1,7 @@
+Prompt 1: "O que são métodos ágeis?"
+
+Prompt 1.1: "Estou querendo fazer uma apresentação para uma turma de primeiro semestre do curso de ciência da computação sobre o tópico de Métodos ágeis. Faça um roteiro sobre o que posso abranger sobre esse assunto."
+
+Prompt 2: "Crie um código para calcular a sequência de Fibonacci"
+
+Prompt 2.1: "Crie um código em C para calcular a sequência de Fibonacci utilizando recursão e programação estruturada e adicione comentários nas partes importantes do código."
