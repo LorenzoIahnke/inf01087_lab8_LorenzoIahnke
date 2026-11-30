@@ -1,4 +1,4 @@
-\# LABORATORIO 8
+# LABORATORIO 8
 
 
 
@@ -6,19 +6,11 @@ Este foi um laboratório para realizar experiências com LLMs, a escolhida foi C
 
 
 
-\## AI Usage Statement
+## AI Usage Statement
 
-Este trabalho utilizou uma ferramenta de IA generativa para auxiliar na geração de explicações e
-
-exemplos de código.
-
-
+Este trabalho utilizou uma ferramenta de IA generativa para auxiliar na geração de explicações e exemplos de código.
 
 Todos os prompts utilizados estão documentados em prompts.txt.
 
-
-
-As respostas foram revisadas, testadas e verificadas pelo autor antes de serem incluídas no
-
-relatório.
+As respostas foram revisadas, testadas e verificadas pelo autor antes de serem incluídas no relatório.
 
